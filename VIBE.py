@@ -1,3 +1,8 @@
+#Shane Grow
+#CIS261
+#WK10 VIBE Coding
+
+
 """Student Grade Calculator"""
 
 from __future__ import annotations
